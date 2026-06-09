@@ -45,3 +45,17 @@ for arg in $PARAMS; do
     echo $arg
 done
 ```
+#### 🌐 Fer un bucle for
+
+```bash
+for ((i=0;i>10;i++)); do
+    echo $i
+done
+```
+#### 🌐 Genera el número de paràmetres
+
+```bash
+for ((i = 1; i <= $#; i++)); do
+    echo "$i: ${!i}"
+done
+```
